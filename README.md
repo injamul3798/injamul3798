@@ -3,6 +3,15 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=600&lines=AI+Engineer+%7C+ML+Specialist;Computer+Vision+%2B+NLP+Researcher+%7C+Generative+AI+%26+LLM+Enthusiast;Python+Backend+Developer;Open+Source+Contributor" alt="Typing SVG" />
 </div>
 
+### Combined GitHub Contributions
+
+This graph adds my personal and professional GitHub accounts. The contribution counter GitHub shows on this profile stays the personal account only.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/injamul3798/github-contribution-aggregator/main/assets/contributions-dark.svg" />
+  <img alt="Combined GitHub contributions from personal and professional accounts" src="https://raw.githubusercontent.com/injamul3798/github-contribution-aggregator/main/assets/contributions-light.svg" width="100%" />
+</picture>
+
 ##  About Me
 
 I'm an **AI Engineer** specializing in **LLM applications**, **Computer Vision**, and **Natural Language Processing**, with strong expertise in building production-grade AI systems and scalable backend solutions.
