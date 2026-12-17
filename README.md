@@ -1,145 +1,113 @@
-# Hi there, I'm Injamul! 👋
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=600&lines=AI+Engineer+%7C+ML+Specialist;Computer+Vision+%2B+NLP+Researcher+%7C+Generative+AI+%26+LLM+Enthusiast;Python+Backend+Developer;Open+Source+Contributor" alt="Typing SVG" />
-</div>
+# Injamul Haque
+
+AI Engineer at [Ajentica](https://www.ajentica.ai/). I build production LLM applications, multi-agent systems, and computer-vision models, and I publish the work in public repositories.
+
+Previously an AI Engineer at [Interactive Cares](https://www.interactivecares.com/) and an ML Engineer at DevTechGuru. B.Sc. in Computer Science and Engineering, Daffodil International University (2020–2024), CGPA 3.74. Based in Dhaka, Bangladesh.
+
+[Portfolio](https://injamul-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/injamul-haque98/) · [ResearchGate](https://www.researchgate.net/lab/Md-Injamul-Haque-Lab) · [Email](mailto:injamulhaque9117@gmail.com)
+
+## Combined GitHub Contributions
+
+Personal and professional accounts, added by day. GitHub's own counter on this profile stays the personal account only.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/injamul3798/github-contribution-aggregator/main/assets/contributions-dark.svg?v=2" />
-  <img alt="Combined GitHub contributions from personal and professional accounts" src="https://raw.githubusercontent.com/injamul3798/github-contribution-aggregator/main/assets/contributions-light.svg?v=2" width="100%" />
+  <img alt="Combined GitHub contribution heatmap" src="https://raw.githubusercontent.com/injamul3798/github-contribution-aggregator/main/assets/contributions-light.svg?v=2" width="100%" />
 </picture>
 
-##  About Me
+## What I work on
 
-I'm an **AI Engineer** specializing in **LLM applications**, **Computer Vision**, and **Natural Language Processing**, with strong expertise in building production-grade AI systems and scalable backend solutions.
+- Multi-agent RAG, voice agents, and LLM applications in production
+- Fine-tuning and post-training, including LoRA, PPO, and GRPO
+- Medical computer vision, especially ultrasound object detection
+- FastAPI, Django, and Docker, with CI/CD on AWS and Google Cloud
 
-- 🔭 **Currently working at [Ajentica](https://www.ajentica.ai/) as AI Engineer (L2) (July 2026 - Present)**
-  - Working on multi-agent Retrieval-Augmented Generation (RAG) and LLM-based applications.
-  - Designing collaborative agent workflows and advanced retrieval strategies to build scalable generative AI systems.
+## Experience
 
-- 🏢 **Previously at [Interactive Cares](https://www.interactivecares.com/) (Jul 2025 - 2026) as AI Engineer**
-  - Engineered multi-agent AI interview system supporting concurrent sessions using GPT-5, GPT-4o-mini, and Gemini 2.5 Flash with **~60% cost optimization**
-  - Built enterprise chatbot using LangChain, Redis caching, and async processing - achieving **~45% response time reduction** and **~35% throughput improvement**
-  - Optimized STT/TTS pipelines (Faster-Whisper, Google TTS) reducing latency from **~2s to <200ms**
-  - Developed production-grade systems with CI/CD automation and secure coding practices
+**AI Engineer (L2), [Ajentica](https://www.ajentica.ai/)** · July 2026–present
 
-- 🏢 **Previously at DevTechGuru Limited (Jan 2024 - Jul 2025)**
-  - Developed AI-assisted Hip Surgery system integrating with hospital C-ARM, reducing pre-operative planning time by **~30%**
-  - Engineered vehicle number plate detection system using YOLOv8 achieving **93% accuracy** from live CCTV feeds
-  - Built Django-based parking management system with AI modules, REST APIs, and Redis caching - reducing API calls by **~40%** and improving data retrieval by **~30%**
-  - Implemented role-based access control system reducing unauthorized access by **~35%**
+- Built an AI-driven development workflow where LLM agents take a ticket from requirements through design, code, and verification, and a person approves each stage. It runs on 29 agent rules and 9 skills. The team has made about 16,400 commits through it since 21 July 2026.
+- Designed multi-agent orchestration: a coordinating agent splits the work, runs worker agents in separate environments, and passes questions and answers through shared state files.
+- Connected those agents to issue tracking, source control, and a browser through the Model Context Protocol, so they can run UI checks and update tickets.
+- Keep one canonical set of agent rules and skills, synced to Cursor, Claude Code, and GitHub Copilot.
 
-- 🔬 **ML Research Experience at Health Informatics Research Lab, DIU**
-  - Published research on CNN+RNN hybrid model for Bangla news categorization achieving **94.57% accuracy**
-  - Developed RGBNet (Graph Neural Network) for gallbladder cancer detection with **93%+ accuracy** - published in Q1 journal (Results in Engineering, Mar 2025)
-  - Contributed to medical AI research focusing on deep learning, NLP, and computer vision applications
+Also building LLM, agent, and RAG product features with the team. Agents have to verify a claim before stating it, fixed mistakes go into a ledger of about 4,600 entries and become rules or checks, and lint and test gates run before merge.
 
-- 🌱 Currently exploring: **Agentic AI**, **Advanced RAG Systems**, **Multi-Agent Architectures**, and **Real-time AI Processing**
-- 👯 Looking to collaborate on: **AI Research**, **Open Source Projects**, **Healthcare AI**, and **LLM Applications**
-- 💬 Ask me about: **LLMs**, **RAG Pipelines**, **Computer Vision**, **System Architecture**, and **Production AI Deployment**
-- ⚡ Fun fact: Cricket enthusiast 🏏 and competitive programmer with **200+ problems solved**!
+**AI Engineer, [Interactive Cares](https://www.interactivecares.com/)** · July 2025–2026
 
----
+- Built a multi-agent interview system for concurrent sessions on GPT-5, GPT-4o-mini, and Gemini 2.5 Flash.
+- Built an enterprise chatbot with LangChain, Redis, and async processing.
+- Improved speech-to-text and text-to-speech with Faster-Whisper and Google TTS.
 
-## 🎓 Educational Background
+**ML Engineer, DevTechGuru** · January 2024–July 2025  
+Hip-surgery imaging, number-plate detection, and a Django parking system.
 
-**🎓 Bachelor of Science in Computer Science & Engineering**  
-**Daffodil International University** (2020 - 2024) | **CGPA: 3.74/4.00**
+**Research, Health Informatics Research Lab, DIU**  
+Bangla news classification, graph neural networks for gallbladder cancer, and medical imaging.
 
-**📚 Relevant Coursework:** Advanced Data Structures, Machine Learning, Computer Vision, Image Processing, Database Systems, Data Mining, Information Retrieval
+## Open source
 
----
+Public projects from [injamul3798](https://github.com/injamul3798). Descriptions are taken from the repositories.
 
-## 🛠️ Technical Arsenal
+### Agents and LLM systems
 
-| Category | Key Skills |
-| :--- | :--- |
-| **Programming Languages** | Python • C++ • Java • JavaScript • SQL |
-| **Backend Development** | Django • FastAPI • Flask • RESTful API Design • Asyncio • Multithreading • Redis • MySQL |
-| **LLMs & Generative AI** | LangChain • LlamaIndex • OpenAI (GPT-5/4o/4) • Gemini Models • Prompt Engineering • Multi-agent Systems • Agentic AI • Fine-tuning • JSON-structured Outputs 
-| **RAG & Vector Databases** | Advanced RAG Pipelines • Embeddings • Document Loaders • Chunking Strategies • FAISS • Chroma • Pinecone • Weaviate • Semantic Search |
-| **ML & Deep Learning** | TensorFlow • PyTorch • Scikit-learn • Keras • NumPy • Pandas • Transfer Learning • Model Optimization |
-| **Computer Vision** | YOLOv8 • OpenCV • Image Segmentation • Object Detection • Medical Imaging • OCR |
-| **NLP** | BERT • Transformers • Text Classification • Sentiment Analysis • Bengali NLP • NLP Pipelines |
-| **Cloud & DevOps** | AWS EC2 • Docker • Git/GitHub • CI/CD •  Logging & Observability |
-| **Development Tools** | GitHub Copilot • Cursor • VS Code • Jupyter • Postman 
+| Project | What it is |
+| --- | --- |
+| [AI Voice Sales Agent](https://github.com/injamul3798/ai-voice-sales-agent) | FastAPI voice agent for course sales, lead qualification, and objection handling |
+| [Multi-agent Research Assistant](https://github.com/injamul3798/Multi-agent-research-assistant-LangGraph) | Six agents for search, summarization, and RAG claim checks, with human review. LangGraph, FastAPI, ChromaDB |
+| [Coding Research Agent](https://github.com/injamul3798/Coding-research-agent) | Django app that answers technical questions about public GitHub repos and local code with grounded evidence |
+| [AI Email Reading Agent](https://github.com/injamul3798/AI-Email-Reading-Agent) | Real-time email triage with a React dashboard. FastAPI, SQLite, Docker |
+| [Practical Agent Engineering](https://github.com/injamul3798/Practical-agent-engineering) | Hands-on notes for agents, browser automation, and multi-agent workflows |
+| [LLM Fine-tuning Lab](https://github.com/injamul3798/LLM-Fine-tuning-RL-Hands-on-Lab-code-Intro-to-Post-training) | Notes and code for LLM fine-tuning and post-training, including PPO and GRPO |
+| [EdTech Support LoRA](https://github.com/injamul3798/edtech-support-llm-lora-finetuning) | LoRA fine-tune for an ed-tech customer-support assistant |
+| [Inventory MCP SQL Agent](https://github.com/injamul3798/inventory-mcp-sql-agent) | Read-only SQL assistant using the OpenAI Responses API and MCP tools |
+| [Lead Intake Pipeline](https://github.com/injamul3798/n8n-fastapi-ai-lead-pipeline) | Lead extraction and intent classification with FastAPI, n8n, and OpenAI |
 
-## 🏆 Competitive Programming & Achievements
+### Medical AI and computer vision
 
-### 💻 **Coding Platforms**
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/injamul_3798)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/injamul01_3798)
+| Project | What it is |
+| --- | --- |
+| [GB-YOLOv7](https://github.com/injamul3798/GB-YOLOv7) | Official code for the gallbladder ultrasound paper. Enhanced YOLOv7 with NAM, GAM, and Grad-CAM |
+| [Bilingual Medical RAG API](https://github.com/injamul3798/bilingual-medical-rag-api) | English/Japanese medical RAG with FastAPI, FAISS, and multilingual embeddings |
+| [Bengali RAG QA](https://github.com/injamul3798/BengaliRAG-QA) | English and Bengali RAG over PDFs, with short-term and long-term memory |
+| [Doctor Finder](https://github.com/injamul3798/agentic-doctor-finder) | Symptom-based search for doctors and hospitals |
+| [Hospital Appointment Agent](https://github.com/injamul3798/Agentic-AI-LLM-based-hospital-appointment) | Gemini chat for symptom analysis, doctor recommendations, and booking |
+| [Jersey Number Recognition](https://github.com/injamul3798/Jersey_Number_Recognition) | Hybrid number recognition with transfer learning and a BiLSTM |
 
-- 🏅 **500+ Problems Solved** across multiple platforms
-- 🎯 **Languages:** C++, Python, Java for competitive programming
-- 🧮 **Focus Areas:** Data Structures, Algorithms, Dynamic Programming, Graph Theory
-- 🏆 **Active Participation** in coding contests and challenges
+### Tools
 
----
+| Project | What it is |
+| --- | --- |
+| [App Lock](https://github.com/injamul3798/app-lock) | Offline Android app locker with pattern, PIN, and biometrics |
+| [Ad Guard Remover](https://github.com/injamul3798/Ad-Guard-Remover) | Chrome extension that blocks YouTube ads |
+| [Resume Analyzer](https://github.com/injamul3798/ai-based-resume-making) | Resume-to-job-description keyword suggestions |
+| [SpeakUp AI](https://github.com/injamul3798/Speakup-ai-realtime-coach) | Real-time English speaking coach with Gemini |
 
-## 📜 Research & Publications
+Earlier public work includes [BERT fine-tuning for e-commerce text](https://github.com/injamul3798/Fine-Tuning-BERT-for-E-commerce-Text-Classification-A-Multi-category-Approach), Bangla news classification, and machine-learning course projects.
 
-### 📝 **Published Papers**
+## Research
 
+1. **Attention-driven deep object detection for improved gallbladder cancer diagnosis from ultrasound images.** *Engineering Applications of Artificial Intelligence*, 2026. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0952197626010390)
+2. **A region-of-interest embedded graph neural architecture for gallbladder cancer detection.** *Results in Engineering*, 2025. [ResearchGate](https://www.researchgate.net/publication/389864226_A_region-of-interest_embedded_graph_neural_architecture_for_gallbladder_cancer_detection)
+3. **NewsNet: A Comprehensive Neural Network Hybrid Model for Efficient Bangla News Categorization.** Conference paper, 2024. [ResearchGate](https://www.researchgate.net/publication/385534601_NewsNet_A_Comprehensive_Neural_Network_Hybrid_Model_for_Efficient_Bangla_News_Categorization)
+4. **Integrating Explainable AI and Machine Learning for Superior Brain Tumor MRI Classification.** 2025. [ResearchGate](https://www.researchgate.net/publication/395990558_Integrating_Explainable_AI_and_Machine_Learning_for_Superior_Brain_Tumor_MRI_Classification)
+5. **An Efficient Framework for Transliteration Sentence Identification of Low Resource Languages Using Hybrid BERT-BiGRU.** Conference paper, 2024. [ResearchGate](https://www.researchgate.net/publication/385548116_An_Efficient_Framework_for_Transliteration_Sentence_Identification_of_Low_Resource_Languages_Using_Hybrid_BERT-BiGRU)
+6. **Impact of Lifestyle on Career: A Review.** Book chapter, 2023. [ResearchGate](https://www.researchgate.net/publication/376642430_Impact_of_Lifestyle_on_Career_A_Review)
 
-## 📄 Publications
+## Skills
 
-1. **Attention-driven deep object detection for improved gallbladder cancer diagnosis from ultrasound images**  
-   Md Injamul Haque, Saiful Islam, Sadia Sultana Chowa, Md Awlad Hossen Rony, Kaniz Fatema, Md Mehedi Hassan, Md Rafiqul Islam, Md Zahid Hasan, Asif Karim, Sami Azam  
-   *Engineering Applications of Artificial Intelligence, Volume 176, Part 1, 15 July 2026, 114757.*  
-   https://doi.org/10.1016/j.engappai.2026.114757  
-   [View on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0952197626010390)
+**Languages:** Python, C++, Java, JavaScript, SQL  
+**AI:** LangChain, LlamaIndex, LangGraph, PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenAI, Gemini  
+**Backend:** FastAPI, Django, Flask, Redis, MySQL, PostgreSQL  
+**Vision and NLP:** YOLOv8, OpenCV, medical imaging, transformers, Bengali NLP  
+**Delivery:** Docker, GitHub Actions, AWS, Google Cloud Run
 
-2. **A region-of-interest embedded graph neural architecture for gallbladder cancer detection**  
-   S. Islam, Md. Injamul Haque, Mushrat Jahan, Md. Zahid Hasan, Md. Awlad Hossen Rony, Kaniz Fatema, Taslima Ferdaus Shuva, Muhammad Ali Abdullah Almoyad, Abdullah Al-Mamun Bulbul, Md. Tanvir Rahman, Md Whaiduzzaman, Touhid Bhuiyan, Mohammad Ali Moni  
-   *Results in Engineering, 26 (2025) 104624 — Available online 14 Mar 2025.*  
-   [View on ResearchGate](https://www.researchgate.net/publication/389864226_A_region-of-interest_embedded_graph_neural_architecture_for_gallbladder_cancer_detection)
+## More
 
-3. **NewsNet: A Comprehensive Neural Network Hybrid Model for Efficient Bangla News Categorization**  
-   Shakil Rana, Md. Injamul Haque, Naznin Sultana, Saiful Islam, …  
-   *Conference Paper — Jun 2024.*  
-   [View on ResearchGate](https://www.researchgate.net/publication/385534601_NewsNet_A_Comprehensive_Neural_Network_Hybrid_Model_for_Efficient_Bangla_News_Categorization)
+Competitive programming in C++, Python, and Java. [HackerRank](https://www.hackerrank.com/profile/injamul_3798) · [CodeChef](https://www.codechef.com/users/injamul01_3798)
 
-4. **Integrating Explainable AI and Machine Learning for Superior Brain Tumor MRI Classification**  
-   Md. Injamul Haque, Shakil Rana, Saiful Islam, …  
-   *Research — Sep 2025.*  
-   [View on ResearchGate](https://www.researchgate.net/publication/395990558_Integrating_Explainable_AI_and_Machine_Learning_for_Superior_Brain_Tumor_MRI_Classification)
+Looking for Master's or Ph.D. opportunities in computer science and artificial intelligence.
 
-5. **An Efficient Framework for Transliteration Sentence Identification of Low Resource Languages Using Hybrid BERT-BiGRU**  
-   Saiful Islam, Md Jabed Hosen, Fowzia Rahman Taznin, Md. Injamul Haque, Shakil Rana, …  
-   *Conference Paper — Jun 2024.*  
-   [View on ResearchGate](https://www.researchgate.net/publication/385548116_An_Efficient_Framework_for_Transliteration_Sentence_Identification_of_Low_Resource_Languages_Using_Hybrid_BERT-BiGRU)
-
-6. **Impact of Lifestyle on Career: A Review**  
-   Md Jabed Hosen, Md. Injamul Haque, Saiful Islam, Ahmed Wasif Reza, …  
-   *Chapter — Dec 2023.*  
-   [View on ResearchGate](https://www.researchgate.net/publication/376642430_Impact_of_Lifestyle_on_Career_A_Review)
-
-
-
-### 🔬 **Research Interests**
-- Medical AI and Healthcare Informatics
-- Graph Neural Networks for Healthcare
-- Bengali Natural Language Processing
-- Computer Vision in Medical Imaging
-- Reinforcement Learning
-
----
-## 🤝 Let's Connect & Collaborate!
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injamul-haque98/)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/lab/Md-Injamul-Haque-Lab)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/injamul3798)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:injamulhaque9117@gmail.com)
-
-**📧 Email:** injamulhaque9117@gmail.com  
-**📱 Phone:** +88-01745-449117  
-**📍 Location:** Dhaka, Bangladesh  
-
-**🎓 Actively seeking** **Master’s or PhD opportunities** in **Computer Science & Artificial Intelligence**, passionate about **cutting-edge research**, **innovative AI projects**, and **advancing next-generation AI technologies**.
-
-</div>
-
-
-*"Building intelligent systems that make a difference in healthcare, automation, and beyond. Let's create the future together!"* 🚀
+**Email:** injamulhaque9117@gmail.com  
+**Phone:** +88-01745-449117  
+**Location:** Dhaka, Bangladesh
